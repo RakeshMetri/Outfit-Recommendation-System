@@ -1,4 +1,4 @@
-# Outfit Project
+# Outfit Recommendation System
 
 AI-powered outfit recommendation system with React frontend and FastAPI backend.
 
